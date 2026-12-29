@@ -1,0 +1,22 @@
+[
+  {"method": "GET", "path": "/v1/{league}/games", "params": ["cursor", "date", "from", "league", "opponent_id", "page", "park_id", "per_page", "season", "stage", "status", "team_id", "to"]},
+  {"method": "GET", "path": "/v1/{league}/games/{id}", "params": ["id", "league"]},
+  {"method": "GET", "path": "/v1/{league}/games/{id}/boxscore", "params": ["id", "league"]},
+  {"method": "GET", "path": "/v1/{league}/games/{id}/plays", "params": ["id", "league"]},
+  {"method": "GET", "path": "/v1/results/yesterday", "params": []},
+  {"method": "GET", "path": "/v1/{league}/changes", "params": ["cursor", "league", "per_page", "since"]},
+  {"method": "GET", "path": "/v1/leagues", "params": []},
+  {"method": "GET", "path": "/v1/{league}/fields", "params": ["league", "part"]},
+  {"method": "GET", "path": "/v1/{league}/standings", "params": ["date", "league", "season"]},
+  {"method": "GET", "path": "/v1/{league}/teams", "params": ["league", "page", "per_page", "season"]},
+  {"method": "GET", "path": "/v1/{league}/leaders", "params": ["group", "league", "page", "per_page", "qualified", "season", "stage", "stat", "team_id"]},
+  {"method": "GET", "path": "/v1/minors/team-seasons", "params": ["league", "name", "page", "per_page", "season", "team_id"]},
+  {"method": "GET", "path": "/v1/players", "params": ["name", "page", "per_page"]},
+  {"method": "GET", "path": "/v1/players/{id}", "params": ["id"]},
+  {"method": "GET", "path": "/v1/players/{id}/stats", "params": ["group", "id", "league", "season", "stage"]},
+  {"method": "GET", "path": "/v1/players/{id}/games", "params": ["from", "group", "id", "page", "per_page", "season", "stage", "to"]},
+  {"method": "GET", "path": "/v1/mlb/injuries", "params": ["date", "page", "per_page", "player_id", "season", "team_id"]},
+  {"method": "GET", "path": "/v1/parks", "params": ["page", "per_page", "season"]},
+  {"method": "GET", "path": "/v1/parks/{id}", "params": ["id"]},
+  {"method": "GET", "path": "/v1/usage", "params": []}
+]

@@ -1,0 +1,64 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "baseballapi"
+dynamic = ["version"]
+description = "Official Python client for the Baseball API: MLB, NPB, KBO and more. Games, box scores, play by play, standings, leaders, players, career statistics and park factors."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Baseball API" }]
+keywords = [
+    "baseball", "baseball api", "mlb", "mlb api", "baseball data", "baseball statistics", "box scores",
+    "play by play", "pitch data", "standings", "league leaders", "batting average", "npb", "kbo", "sabermetrics",
+    "park factors", "sports data", "sports analytics", "sports api", "sdk", "asyncio",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Framework :: AsyncIO",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = ["httpx>=0.26,<1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-asyncio>=0.21", "mypy>=1.8"]
+
+[project.urls]
+Homepage = "https://baseballapi.net"
+Documentation = "https://baseballapi.net/documentation"
+Source = "https://github.com/BaseballAPI/python-sdk"
+Issues = "https://github.com/BaseballAPI/python-sdk/issues"
+Changelog = "https://github.com/BaseballAPI/python-sdk/blob/main/CHANGELOG.md"
+Support = "https://baseballapi.net/support"
+
+[tool.hatch.version]
+path = "src/baseballapi/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/baseballapi"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/baseballapi", "tests", "examples", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.mypy]
+strict = true
+files = ["src/baseballapi"]
