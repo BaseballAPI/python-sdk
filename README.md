@@ -50,7 +50,7 @@ What a league holds differs. `baseball.leagues.list()` says how many of its game
 ## Install
 
 ```bash
-pip install git+https://github.com/BaseballAPI/python-sdk
+pip install baseballapi
 ```
 
 Python 3.9 or newer. The only dependency is [httpx](https://www.python-httpx.org).
